@@ -1,10 +1,10 @@
-# OpenHarmony 日记本 · 两个页面学 ArkUI 状态共享
+# HarmonyDiary · 用 OpenHarmony 日记本学 ArkUI 状态共享
 
 <p align="center">
-  <a href="https://github.com/Sheldon-Tan/openharmony_app/blob/main/build-profile.json5"><img alt="OpenHarmony · API 12" src="https://img.shields.io/badge/OpenHarmony-API%2012-0078D4"></a>
-  <a href="https://github.com/Sheldon-Tan/openharmony_app/tree/main/entry/src/main/ets/pages"><img alt="language · ArkTS" src="https://img.shields.io/badge/language-ArkTS-007F86"></a>
-  <a href="https://github.com/Sheldon-Tan/openharmony_app/blob/main/entry/src/main/ets/pages/Index.ets"><img alt="UI · ArkUI" src="https://img.shields.io/badge/UI-ArkUI-8656BE"></a>
-  <a href="https://github.com/Sheldon-Tan/openharmony_app/blob/main/entry/src/main/ets/pages/DiaryEdit.ets"><img alt="state · AppStorage" src="https://img.shields.io/badge/state-AppStorage-B25521"></a>
+  <a href="https://github.com/Sheldon-Tan/HarmonyDiary/blob/main/build-profile.json5"><img alt="OpenHarmony · API 12" src="https://img.shields.io/badge/OpenHarmony-API%2012-0078D4"></a>
+  <a href="https://github.com/Sheldon-Tan/HarmonyDiary/tree/main/entry/src/main/ets/pages"><img alt="language · ArkTS" src="https://img.shields.io/badge/language-ArkTS-007F86"></a>
+  <a href="https://github.com/Sheldon-Tan/HarmonyDiary/blob/main/entry/src/main/ets/pages/Index.ets"><img alt="UI · ArkUI" src="https://img.shields.io/badge/UI-ArkUI-8656BE"></a>
+  <a href="https://github.com/Sheldon-Tan/HarmonyDiary/blob/main/entry/src/main/ets/pages/DiaryEdit.ets"><img alt="state · AppStorage" src="https://img.shields.io/badge/state-AppStorage-B25521"></a>
 </p>
 
 [English](README.md) · **简体中文**
@@ -17,7 +17,7 @@
 
 ## 运行示例
 
-1. [下载并解压源码](https://github.com/Sheldon-Tan/openharmony_app/archive/refs/heads/main.zip)，使用安装了 OpenHarmony API 12 SDK 的 DevEco Studio 打开包含 [build-profile.json5](build-profile.json5) 的目录。
+1. [下载并解压源码](https://github.com/Sheldon-Tan/HarmonyDiary/archive/refs/heads/main.zip)，使用安装了 OpenHarmony API 12 SDK 的 DevEco Studio 打开包含 [build-profile.json5](build-profile.json5) 的目录。
 2. 同步依赖，选择 `entry` 模块和兼容的模拟器或设备。根据本机环境配置 SDK 路径，真机调试时按提示完成签名。
 3. 运行后点 **+**，填好标题和内容。心情可选开心、难过、平静、兴奋或生气。点「+ 添加标签」，输入「散步」，点「添加」再保存。
 4. 回到列表页，点「搜索」输入「散步」。点击结果可以继续编辑。「删除日记」会立即删除该条记录。
