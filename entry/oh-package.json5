@@ -1,10 +1,9 @@
 {
   "name": "entry",
   "version": "1.0.0",
-  "description": "Please describe the basic information.",
+  "description": "HarmonyDiary, a two-page OpenHarmony diary example built with ArkUI.",
   "main": "",
   "author": "",
-  "license": "",
+  "license": "MIT",
   "dependencies": {}
 }
-

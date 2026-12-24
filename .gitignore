@@ -1,0 +1,31 @@
+# Local tools and generated dependency trees
+.idea/
+.vscode/
+.hvigor/
+.preview/
+.cxx/
+oh_modules/
+node_modules/
+local.properties
+*.iml
+build/
+*.hap
+*.har
+*.hsp
+*.app
+*.abc
+*.log
+
+# Signing material
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.cer
+*.p7b
+*.pem
+*.key
+*.csr
+*.crt
+*.mobileprovision
+*.local.json5
